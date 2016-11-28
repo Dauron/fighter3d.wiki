@@ -23,31 +23,37 @@ Default keyboard binding for ComBoard is following:
 The meaning of the keys is approximate, because final action depends on key combination - ex. when Left Kick starts "kick" action, than Forward key may in this context mean "high kick", and not "abandon kick and move forward". Everything is up to the designer of the fighting style.
 The 'karate' style included in game contains limited set of animations. The main combos are:
 
-Forward - step forward
-> Forward - jump forward
-> Backward - stop
-> any of the attacks below - stop and attack
-Backward - step backward
-> Forward - stop
-> any of the attacks below - stop and attack
-Left - rotate left
-> Left when the right leg is the front leg - rotate 180 degrees
-> Right - stop
-> any of the attacks below - stop and attack
-Right - rotate right
-> Left - stop
-> Right when the left leg is the front leg - rotate 180 degrees
-> any of the attacks below - stop and attack
-front hand punch - gyaku-tsuki punch
-> Forward - high punch
-> Backward - low punch
-back hand punch - oi-tsuki punch
-> Forward - high punch
-> Backward - low punch
-front leg kick - low raising kick
-> front leg kick - front mai-geri kick
-> > Forward - high front mai-geri kick
-back leg kick - back
+Forward - step forward  
+&gt; Forward - jump forward  
+&gt; Backward - stop  
+&gt; any of the attacks below - stop and attack  
 
-> front leg kick - back mai-geri kick
-> > Forward - high back mai-geri kick
+Backward - step backward  
+&gt; Forward - stop  
+&gt; any of the attacks below - stop and attack  
+
+Left - rotate left  
+&gt; Left when the right leg is the front leg - rotate 180 degrees  
+&gt; Right - stop  
+&gt; any of the attacks below - stop and attack  
+
+Right - rotate right  
+&gt; Left - stop  
+&gt; Right when the left leg is the front leg - rotate 180 degrees  
+&gt; any of the attacks below - stop and attack 
+
+front hand punch - gyaku-tsuki punch  
+&gt; Forward - high punch  
+&gt; Backward - low punch  
+
+back hand punch - oi-tsuki punch  
+&gt; Forward - high punch  
+&gt; Backward - low punch  
+
+front leg kick - low raising kick  
+&gt; front leg kick - front mai-geri kick  
+&gt; &gt; Forward - high front mai-geri kick  
+
+back leg kick - back  
+&gt; front leg kick - back mai-geri kick  
+&gt; &gt; Forward - high back mai-geri kick
