@@ -14,8 +14,8 @@ There are two build configurations available:
 
 ## Linux
 
-Several external packages must be installed before compiling project under Linux. The project depends on following libraries:
-> `-lGLEW -lGLU -lGL -lXxf86vm -l3ds -llua5.1 -lm`
+Several external packages must be installed before compiling project under Linux. The project depends on following libraries:  
+`-lGLEW -lGLU -lGL -lXxf86vm -l3ds -llua5.1 -lm`  
 Most probably the packages will be named something like:
   * libGLdev
   * libGLUdev
