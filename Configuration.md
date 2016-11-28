@@ -1,6 +1,6 @@
 # Introduction
 
-Currently there is no visual configuration of the game. However, it is highly modable via number of configuration files. Some of the settings may be changed during runtime via console (````` for entering the console, `?[ENTER]` for displaying commands available for current scene).
+Currently there is no visual configuration of the game. However, it is highly modable via number of configuration files. Some of the settings may be changed during runtime via console (`` ` `` for entering the console, `?[ENTER]` for displaying commands available for current scene).
 
 All configuration files obey the following conventions:
   * empty lines and lines beginning with '#' character are ignored
@@ -137,12 +137,14 @@ This section defines list of actions which may be automatically taken by the fig
 
 ## Animation mirroring
 This section lists bones that form mirroring pairs, ex. left hand with right hand. This data allows using same animation for both sides of the body.
+
 | **Property `[values]`** | **Description**                                  |
 |:------------------------|:-------------------------------------------------|
 | `bones [int int]`       | adds given pair of bones to the mirroring list   |
 
 ## Actions and combos
 Each occurrence of this section defines one action that may be taken by the fighter. It also defines keys that switch between animations (combos). Each time spans are given in miliseconds.
+
 | **Property `[values]`**             | **Description**                      |
 |:------------------------------------|:-------------------------------------|
 | `name [text]`                       | action name                          |
@@ -165,6 +167,7 @@ Exemplary map may be found in the `/Data/models/level3.map` file. It's definitio
 
 ## Main section
 `[general]` section defines global map settings. It also allows for importing contents of other maps.
+
 | **Property `[values]`** | **Description**                               |
 |:------------------------|:----------------------------------------------|
 | `import [path]`         | path to the external map that should be merged with this map |
@@ -177,6 +180,7 @@ Exemplary map may be found in the `/Data/models/level3.map` file. It's definitio
 
 ## Lighting
 Each `[light]` section defines one light.
+
 | **Property `[values]`** | **Description**                                            |
 |:------------------------|:-----------------------------------------------------------|
 | `type [name]`           | type of the light                                          |
